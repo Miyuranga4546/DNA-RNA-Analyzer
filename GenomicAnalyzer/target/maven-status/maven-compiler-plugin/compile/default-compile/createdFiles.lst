@@ -1,0 +1,11 @@
+model\Researcher.class
+model\RNASequence.class
+model\GenomicSample.class
+model\AnalysisReport.class
+model\InvalidNucleotideException.class
+model\Sequence.class
+ui\HistoryUI.class
+ui\LoginUI.class
+util\DatabaseConnection.class
+ui\MainUI.class
+model\DNASequence.class
